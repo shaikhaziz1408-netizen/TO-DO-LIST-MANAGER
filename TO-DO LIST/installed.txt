@@ -1,0 +1,9 @@
+org.jetbrains.completion.full.line
+com.intellij.notebooks.core
+org.editorconfig.editorconfigjetbrains
+com.intellij.properties
+org.toml.lang
+intellij.jupyter
+Subversion
+org.jetbrains.security.package-checker
+org.jetbrains.idea.maven
